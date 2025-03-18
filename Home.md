@@ -18,7 +18,7 @@ Windows | The count of visitors for each Windows version | Sessions (referred to
 Device | The count of visitors for each device type (desktop/mobile/tablet) | Sessions (referred to as "Visits")
 
 
-## Metric Definitions
+## Metrics Definitions
 
 * **Event Count**: The number of times that users triggered an event.
 
