@@ -8,6 +8,7 @@ Download | The count of download events for each downloaded file | Event Count
 Traffic-source | The count of visitors for each traffic source | Sessions (referred to as "Visits")
 Device-model | The count of visitors for each device model | Sessions (referred to as "Visits")
 Domain | The count of visitors for each domain | Sessions (referred to as "Visits")
+Site| The count of visitors for each hostname | Sessions (referred to as "Visits")
 Second-level-domain | The count of visitors to participating second-level-domains | Sessions (referred to as "Visits")
 Language | The count of visitors for each browser language code | Sessions (referred to as "Visits")
 OS-Browser | The count of visitors broken down by browser and operating system | Sessions (referred to as "Visits")
